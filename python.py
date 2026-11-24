@@ -1,2 +1,1 @@
-print(`merhamma´)
-
+print("Merhaba")
