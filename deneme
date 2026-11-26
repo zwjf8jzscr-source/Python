@@ -1,0 +1,27 @@
+print('Yiğitìn hesap makinesine hoşgeldiniz')
+
+sayi = float(input('bir sayı giriniz'))
+
+islem = input('yapmak istediğiniz işlemi seçiniz (+, -, *, /): ')
+
+sayi2 = float(input('ikinci sayıyı giriniz'))
+
+if islem == '+':
+    sonuc = sayi + sayi2
+    print('Sonuç: ', sonuc)
+elif islem == '-':
+    sonuc = sayi - sayi2
+    print('Sonuç: ', sonuc)
+elif islem == '*':
+    sonuc = sayi * sayi2
+    print('Sonuç: ', sonuc)
+elif islem == '/':
+    if sayi2 != 0:
+        sonuc = sayi / sayi2
+        print('Sonuç: ', sonuc)
+    else:
+        print('Hata: Bir sayıyı sıfıra bölemezsiniz.')
+else:
+    print('Geçersiz işlem seçtiniz. Lütfen +, -, *, / işlemlerinden birini seçiniz.')
+
+
